@@ -26,7 +26,7 @@ may be Rumba on both sides. The client and server functionality of Rumba may be 
 
 ## Building Web Sites
 
-Rumba has a suite of HTML and CSS functions that make it simple to build web pages.
+Rumba has a suite of HTML and CSS functions that make it simple to build simple web pages.
 
 ## The Rumba Web Administrator
 
