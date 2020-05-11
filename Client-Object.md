@@ -1,5 +1,24 @@
 ## Client Object
 
+## Properties
+[Buffer](Client-Property-Buffer),
+[Host](Client-Property-Host),
+[LogCongaEvent](Client-Property-LogCongaEvent),
+[LogMessages](Client-Property-LogMessages),
+[Port](Client-Property-Port),
+[Version](Client-Property-Version) 
+
+## Methods
+[Close](Client-Method-Close)
+[Connect](Client-Method-Connect)
+[NewClient](Client-Method-NewClient)
+[Receive](Client-Method-Receive)
+[Send](Client-Method-Send)
+[SendAndReceive](Client-Method-SendAndReceive)
+[SendExpect100](Client-Method-SendExpect100)
+
+
+## About
 The Client object is a client-side object that represents a client connection to a server.
 
 A new client is created using the static [NewClient](Client-Method-NewClient) method. Properties relating to the
