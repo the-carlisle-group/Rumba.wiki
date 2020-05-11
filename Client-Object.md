@@ -9,12 +9,12 @@
 [Version](Client-Property-Version) 
 
 ## Methods
-[Close](Client-Method-Close)
-[Connect](Client-Method-Connect)
-[NewClient](Client-Method-NewClient)
-[Receive](Client-Method-Receive)
-[Send](Client-Method-Send)
-[SendAndReceive](Client-Method-SendAndReceive)
+[Close](Client-Method-Close),
+[Connect](Client-Method-Connect),
+[NewClient](Client-Method-NewClient),
+[Receive](Client-Method-Receive),
+[Send](Client-Method-Send),
+[SendAndReceive](Client-Method-SendAndReceive),
 [SendExpect100](Client-Method-SendExpect100)
 
 
