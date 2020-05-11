@@ -1,7 +1,7 @@
 ## Properties
 [Buffer](Client-Property-Buffer),
 [Host](Client-Property-Host),
-[LogCongaEvent](Client-Property-LogCongaEvent),
+[LogCongaEvents](Client-Property-LogCongaEvents),
 [LogMessages](Client-Property-LogMessages),
 [Port](Client-Property-Port),
 [Version](Client-Property-Version) 
