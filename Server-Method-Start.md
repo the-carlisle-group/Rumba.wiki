@@ -1,0 +1,8 @@
+## Start Method
+
+~~~
+R←X Start Y
+~~~
+
+The Start method starts up a server. X is a server, Y is 0, R is 0.
+
