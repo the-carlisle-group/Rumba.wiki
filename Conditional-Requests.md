@@ -1,6 +1,6 @@
 Rumba supports conditional requests as defined in RFC 7232. It is up to the application developer
-to provide values for the →[##.Objects.Response.Properties.ETag] and
-→[##.Objects.Response.Properties.LastModified] properties in a Rumba responses to GET and HEAD
+to provide values for the `Etag` and
+`LastModified` properties in a Rumba responses to GET and HEAD
 requests. Rumba will then create ETag and LastModified headers in the response. Both headers
 should be provided if possible.
 
