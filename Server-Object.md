@@ -1,15 +1,12 @@
 
 ## Properties
-* [CongaTimeout] (Server-CongaTimeout-Property) 
-* [Context] (Server-Context-Property)   
+* [CongaTimeout] (Server-Property-CongaTimeout) 
+* [Context] (Server-Property-Context)   
 ## Methods
-* [NewServer](Server-NewServer-Method)
-* [Start](Server-Start-Method)
+* [NewServer](Server-Method-NewServer)
+* [Start](Server-Method-Start)
 * [ClearCache](Server-Method-ClearCache) 
  
-[ClearCache](Server-Method-ClearCache)
-
-
 The server object represents a server.
 
 A server object is created using the static `NewServer` method. Various properties may
