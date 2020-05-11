@@ -1,0 +1,9 @@
+## NewUpstreamServer Method
+
+~~~
+R←NewUpstreamServer X
+~~~
+
+The NewServer method creates a new upstream server object. This is a static method requiring no
+left argument. X is 0, R is an UpstreamServer object.
+
