@@ -7,7 +7,7 @@
 * [Start Method] (Server-Start-Method)
 * [ClearCache Method] (Server-ClearCache-Method) 
  
-
+[ClearCache](Server-ClearCache-Method)
 
 
 The server object represents a server.
