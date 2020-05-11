@@ -1,0 +1,6 @@
+## Host Property
+
+The Host property specifies the host that the client will connect to. It needs to be specified before the
+client connects to the server. Once the connection is made, the Host property is read-only.
+
+This property defaults to localhost.
