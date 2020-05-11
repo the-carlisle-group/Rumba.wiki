@@ -1,4 +1,4 @@
-# CongaTimeout Property
+## CongaTimeout Property
 
 The CongaTimeout property specifies the number of milliseconds at which the Conga wait should
 timeout and the server should perform house keeping. The default value is 5000 (5 seconds).
