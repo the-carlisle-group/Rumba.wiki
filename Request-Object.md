@@ -1,12 +1,12 @@
 ## Properties
-[Compress](Client-Property-Compress),
-[Headers](Client-Property-Headers),
-[Method](Client-Property-Method),
-[URI](Client-Property-URI),
-[Version](Client-Property-Version)
+[Compress](Request-Property-Compress),
+[Headers](Request-Property-Headers),
+[Method](Request-Property-Method),
+[URI](Request-Property-URI),
+[Version](Request-Property-Version)
 
 ## Methods
-[NewRequest](Client-Method-NewRequest)
+[NewRequest](Request-Method-NewRequest)
 
 
 ## About
