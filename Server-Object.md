@@ -3,9 +3,9 @@
 * [CongaTimeout] (Server-CongaTimeout-Property) 
 * [Context] (Server-Context-Property)   
 ## Methods
-* [NewServer Method] (Server-NewServer-Method)
-* [Start Method] (Server-Start-Method)
-* [ClearCache Method] (Server-ClearCache-Method) 
+* [NewServer](Server-NewServer-Method)
+* [Start](Server-Start-Method)
+* [ClearCache](Server-ClearCache-Method) 
  
 [ClearCache](Server-ClearCache-Method)
 
