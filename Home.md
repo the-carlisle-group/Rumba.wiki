@@ -1,6 +1,4 @@
-# Introduction
-
-## What Rumba Is
+## Introduction
 
 Rumba is an HTTP/1.1 toolkit implemented in Dyalog APL that sits on top of Conga, a Dyalog APL
 interprocess communication tool. Rumba handles all of the details of composing, parsing, sending
@@ -12,8 +10,6 @@ As an origin server, Rumba responds to HTTP requests. As an edge server, Rumba a
 cache, and forwards requests to an origin server. As a reverse proxy, or load balancer,
 Rumba also acts as a cache, and forwards requests to an array of upstream servers. 
 In addition, this provides for active replication. 
-
-## The General Idea
 
 On the server side, Rumba is a web server that delivers HTTP messages to the APL programmer in an
 easily digestible form. The APL programmer provides a callback function to handle all requests to
