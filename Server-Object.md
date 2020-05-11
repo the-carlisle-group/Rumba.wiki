@@ -1,7 +1,7 @@
 
 ## Properties
-* [CongaTimeout] (Server-Property-CongaTimeout) 
-* [Context] (Server-Property-Context)   
+* [CongaTimeout](Server-Property-CongaTimeout) 
+* [Context](Server-Property-Context)   
 ## Methods
 * [NewServer](Server-Method-NewServer)
 * [Start](Server-Method-Start)
