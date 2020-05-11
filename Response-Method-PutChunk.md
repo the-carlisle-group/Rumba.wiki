@@ -1,4 +1,4 @@
-# PutChunk Method
+## PutChunk Method
 
 ~~~
 R←X PutChunk Y
