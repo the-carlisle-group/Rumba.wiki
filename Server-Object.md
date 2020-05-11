@@ -5,9 +5,9 @@
 ## Methods
 * [NewServer](Server-NewServer-Method)
 * [Start](Server-Start-Method)
-* [ClearCache](Server-ClearCache-Method) 
+* [ClearCache](Server-Method-ClearCache) 
  
-[ClearCache](Server-ClearCache-Method)
+[ClearCache](Server-Method-ClearCache)
 
 
 The server object represents a server.
