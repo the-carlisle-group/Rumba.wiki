@@ -1,5 +1,3 @@
-## Client Object
-
 ## Properties
 [Buffer](Client-Property-Buffer),
 [Host](Client-Property-Host),
