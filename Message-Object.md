@@ -1,6 +1,28 @@
 ## Properties
+[Content](Message-Property-Content),
+[ContentLength](Message-Property-ContentLength),
+[Fragment](Message-Property-Fragment),
+[Gzip](Message-Property-Gzip),
+[Headers](Message-Property-Headers),
+[MatrixParmeters](Message-Property-MatrixParameters),
+[Method](Message-Property-Method),
+[Path](Message-Property-Path),
+[Query](Message-Property-Query),
+[QueryParameters](Message-Property-QueryParameters),
+[ReasonPhrase](Message-Property-ReasonPhrase),
+[Segments](Message-Property-Segments),
+[StatusCode](Message-Property-StatusCode),
+[URI](Message-Property-URI),
+[Version](Message-Property-Version),
+[VersionNumber](Message-Property-VersionNumber)
+
+
+
 
 ## Methods
+[GetHeaderValue](Message-Method-GetHeaderValue),
+[GetQueryParameter](Message-Method-GetQueryParameter),
+[GetUncompressedContent](Message-Method-GetUncompressedContent)
 
 ## About
 
