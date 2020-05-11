@@ -1,4 +1,4 @@
-# Handling Requests and Constructing Responses
+## Handling Requests and Constructing Responses
 
 The NewServer function creates a new server:
 
