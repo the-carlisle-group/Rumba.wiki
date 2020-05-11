@@ -1,6 +1,13 @@
-Properties
 
-Methods
+## Properties
+        [CongaTimeout] (Server-CongaTimeout-Property) 
+        [Context] (Server-Context-Property)   
+## Methods
+       [NewServer Method] (Server-NewServer-Method)
+      [Start Method] (Server-Start-Method)
+       [ClearCache Method] (Server-ClearCache-Method) 
+ 
+
 
 
 The server object represents a server.
