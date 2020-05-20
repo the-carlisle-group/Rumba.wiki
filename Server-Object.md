@@ -1,5 +1,6 @@
 
 ## Properties
+[CertType](Server-Property-CertType),
 [CongaTimeout](Server-Property-CongaTimeout), 
 [Context](Server-Property-Context),
 [DisplayRequests](Server-Property-DislayRequests),
