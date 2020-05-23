@@ -1,0 +1,2 @@
+## PublicCertFile Property
+Specifies the public certificate file required for a secure server. If the file name is not fully qualified, then it is assumed to exist under `'Assets/Runtime/TestCertificates/server/'`. It defaults to the test file provided by Conga, `'localhost-cert.pem'`. 
