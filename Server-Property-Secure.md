@@ -1,0 +1,2 @@
+## Secure Property
+Boolean. Determines whether or not the server is run a secure server. The default is 1. If secure, the [PublicCertFile](Server-Property-PublicCertFile) and [PrivateKeyFile](Server-Property-PrivateKeyFile) properties must be specified. These default to test certificates provided with Rumba.
