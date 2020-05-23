@@ -13,7 +13,7 @@
 [OnHeader](Server-Property-OnHeader),
 [OnRequest](Server-Property-OnRequest),
 [Port](Server-Property-Port),
-[PriveteKeyFile](Server-Property-PrivateKeyFile), 
+[PrivateKeyFile](Server-Property-PrivateKeyFile), 
 [PublicCertFile](Server-Property-PublicCertFile),
 [Secure](Server-Property-Secure),
 [Trap](Server-Property-Trap),
