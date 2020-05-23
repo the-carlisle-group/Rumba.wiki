@@ -1,0 +1,2 @@
+## PrivateKeyFile Property
+Specifies the key file required for a secure server. If the file name is not fully qualified, then it is assumed to exist under . It defaults to the test file provided `'localhost-key.pem'`. 
