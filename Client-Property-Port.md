@@ -1,4 +1,4 @@
 # Port Property
 
-The Port property specifies the port that the server is listening on. It defaults to 80. Once the
+The Port property specifies the port that the server is listening on. It defaults to 443. Once the
 connection is made, the Port property is read-only.
