@@ -15,7 +15,7 @@
 [OnPauseSCM](Server-Property-OnPause),
 [OnRequest](Server-Property-OnRequest),
 [OnStart](Server-Property-OnStart),
-[OnStopSCM])Server-Property-OnStopSCM),
+[OnStopSCM](Server-Property-OnStopSCM),
 [Port](Server-Property-Port),
 [PrivateKeyFile](Server-Property-PrivateKeyFile), 
 [PublicCertFile](Server-Property-PublicCertFile),
