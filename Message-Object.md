@@ -35,7 +35,7 @@ to send. Rumba then composes the Request or Response, building an HTTP message, 
 the wire. A Message object will then be received on the other side.
 
 On the server side, a message object is of type "Request", and is provided to the programmer as the
-right argument to the →[OnRequest](Server-Property-OnRequest)) call back function attached to the server.
+right argument to the [OnRequest](Server-Property-OnRequest)) call back function attached to the server.
 On the client side, a message object is of type "Response" and is provided as the result of the
 [Receive](Client-Method-Receive) method of the client object. Many of the properties of a message
 depend on whether it is a Request or Response message.
