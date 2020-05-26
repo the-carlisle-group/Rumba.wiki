@@ -2,7 +2,7 @@
 [Compress](Request-Property-Compress),
 [Headers](Request-Property-Headers),
 [Method](Request-Property-Method),
-[URI](Request-Property-URI),
+[RequestTarget](Request-Property-RequestTarget),
 [Version](Request-Property-Version)
 
 ## Methods
