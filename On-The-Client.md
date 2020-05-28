@@ -20,7 +20,7 @@ and look at the content type:
 application/json; charset=UTF-8
 ~~~
 
-Since it is JSON, we can dig in and see title of the book:
+Since it is JSON, we can dig in and see the title of the book:
 
 ~~~
       (⎕JSON m.Content).items.volumeInfo.title
