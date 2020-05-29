@@ -1,4 +1,4 @@
-### Properties
+## Properties
 
 [URI](URI-Property-URI),
 [Authority](URI-Property-Authority),
@@ -16,9 +16,11 @@
 [MatrixParameters](URI-Property-MatrixParameters),
 [QueryParameters](URI-Property-QueryParameters)
 
-### Methods
+## Methods
 
 [ComposeURI](URI-Method-ComposeURI),
 [NewURI](URI-Method)
 
 ## About
+
+The URI object is used to parse and compose (HTTP) URIs as defined by RFC3968. It provides properties for all of the component parts of a URI.    The NewURI method takes a URI string and returns a URI object. The properties are percent-decoded where appropriate. The ComposeURI method composes the URI as defined by the object and returns a URI string,  percent-encoded where appropriate. 
