@@ -1,4 +1,4 @@
-ComposeURI Method
+## ComposeURI Method
 
 ~~~
 Z←Y ComposeURI X
