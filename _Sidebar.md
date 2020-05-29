@@ -6,6 +6,7 @@
   * [Conditional Requests](Conditional-Requests)
   * [Running as a Windows Service](Running-As-A-Windows-Service)
 * Object Reference
+  * [URI](URI-Object)
   * [Client](Client-Object)
   * [Request](Request-Object)
   * [Server](Server-Object)
