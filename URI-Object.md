@@ -1,5 +1,3 @@
-## URI Object
-
 ### Properties
 
 [URI](URI-Property-URI),
@@ -18,7 +16,9 @@
 [MatrixParameters](URI-Property-MatrixParameters),
 [QueryParameters](URI-Property-QueryParameters)
 
+### Methods
 
-Methods
+[ComposeURI](URI-Method-ComposeURI),
+[NewURI](URI-Method)
 
-[ComposeURI](URI-Method-ComposeURI)
+## About
