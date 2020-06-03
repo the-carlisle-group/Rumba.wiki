@@ -11,7 +11,7 @@ some properties will be set to configure its operation. For example, the Folder 
 where files and subfolders will be stored:
 
 ~~~
-      s.Folder←'c:MyRumbaServer'
+      s.Folder←'c:\MyRumbaServer'
 ~~~
 
 The LogHTTP property can turn logging on:
