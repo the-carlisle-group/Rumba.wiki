@@ -1,38 +1,43 @@
 ## Handling Requests and Constructing Responses
 
-The NewServer function creates a new server:
+> Note: In the code examples below, `R` is reference to the Rumba API, typically `#.Rumba.Core`.
+
+The [NewServer](Server-Method-NewServer) function creates a new server:
 
 ~~~
-      s←NewServer 0
+      s←R.NewServer 'c:\MyWebSiteOrService'
 ~~~
 
-The server may be started up at this point, and will respond to administrative requests, but usually
-some properties will be set to configure its operation. For example, the Folder property specifies
-where files and subfolders will be stored:
+The argument is the [Folder](Server-Property-Folder) property of the server. The [Start](Server-Method-Start) method starts the server:
 
-~~~
-      s.Folder←'c:\MyRumbaServer'
+~~~  
+      s←s R.Start ''
 ~~~
 
-The LogHTTP property can turn logging on:
+At this point the server is listening for requests on the default [Port](Server-Property-Port) 80, and will serve up static files (including index.html) found in the site folder. 
+
+If left argumnent to Start is elided, and the right argument specifies the folder, then a new server is created and started. Thus, to browse a static site locally all that is needed is:
+
+~~~
+      s←R.Start 'c:\MyWebSiteOrService'
+~~~
+
+and to point the browser to `localhost`.
+
+Usually, however, there are various server properties that need to be specified, and the server should be created first using `NewServer`, allowing 
+properties to specified before starting the server. For example, the LogHTTP property can turn logging on:
 
 ~~~
       s.LogHTTP←1
 ~~~
 
-And the OnRequest property specifies a callback that handles requests:
+And the OnRequest property specifies a callback that handles dynamic requests:
 
 ~~~
       s.OnRequest←'OnRumbaRequest'
 ~~~
 
-The Start method starts the Server listening on the default port:
-
-~~~
-      r←s Start 0
-~~~
-
-Implementing a website or HTTP API in Rumba requires writing the OnRequest callback function. This
+Implementing anything other than a static website in Rumba requires writing the OnRequest callback function. This
 function must return a Rumba Response object. Rumba supplies the right argument which is the
 request message. The simplest implementation of this function might be:
 
@@ -40,7 +45,7 @@ request message. The simplest implementation of this function might be:
       OnRumbaRequest←{
           ⍝ ⍵ ←→ (Request) Message
           ⍝ ← ←→ Response
-          r←#.Rumba.Core.NewResponse ⍵
+          r←R.NewResponse ⍵
           r.Content←'Hello World'
           r
      }
@@ -55,9 +60,9 @@ appropriate response. Consider a simple web site which responds only to a GET on
       OnRumbaRequest←{
           ⍝ ⍵ ←→ (Request) Message
           ⍝ ← ←→ Response
-          ⍵.URL≢'/HelloWorld':⍵ #.Rumba.Core.Respond 404
-          r←#.Rumba.Core.NewResponse ⍵
-          d←#.Rumba.HTML.NewHTMLDocument 0
+          ⍵.URL≢'/HelloWorld':⍵ R.Respond 404
+          r←R.NewResponse ⍵
+          d←R.HTML.NewHTMLDocument 0
           _←d.Add'h1' 'Hello world!'
           r.Content←d
           r
@@ -77,7 +82,7 @@ stay manageable and maintainable. It is useful to first break out requests by me
           m≡'POST':POST ⍵
           m≡'PUT':PUT ⍵
           m≡'DELETE':DELETE ⍵
-          ⍵ #.Rumba.Core.SendResponse 404
+          ⍵ R.SendResponse 404
      }
 ~~~
 
