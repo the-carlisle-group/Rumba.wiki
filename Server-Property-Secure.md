@@ -1,2 +1,2 @@
 ## Secure Property
-Boolean. Determines whether or not the server is run a secure server. The default is 1. If secure, the [PublicCertFile](Server-Property-PublicCertFile) and [PrivateKeyFile](Server-Property-PrivateKeyFile) properties must be specified. These default to test certificates provided with Rumba.
+Boolean. Determines whether or not the server is run a secure server. The default is 0, for unsecure. If secure (1), the [PublicCertFile](Server-Property-PublicCertFile) and [PrivateKeyFile](Server-Property-PrivateKeyFile) properties must be specified. These default to test certificates provided with Rumba. In general, for a secure server, the [Port](Server-Property-Port) should be set to 443.
