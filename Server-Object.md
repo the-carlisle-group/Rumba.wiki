@@ -22,6 +22,8 @@
 [Secure](Server-Property-Secure),
 [Trap](Server-Property-Trap),
 [UpstreamServers](Server-Property-UpstreamServers)
+[UseCongaHTTP](Server-Property-UseCongaHTTP)
+
 
 ## Methods
 [NewServer](Server-Method-NewServer), 
